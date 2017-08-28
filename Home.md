@@ -1,1 +1,1 @@
-[get\_surface\_info 17](#__RefHeading___Toc478163951)
+[get\_surface\_info 17](https://github.com/xucccc/test_wiki/wiki/get_surface_info#get_surface_info)
