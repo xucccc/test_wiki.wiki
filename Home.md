@@ -1,4 +1,3 @@
-{{Wikipedia how-to}}
 ==Microsoft Word==
 === Word2MediaWikiPlus ===
 
